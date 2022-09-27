@@ -1,6 +1,3 @@
-## Source Port:
-# augustus
-
 Game(s): *Caesar III*
 
 Homepage: https://github.com/Keriew/augustus
