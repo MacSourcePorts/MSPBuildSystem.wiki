@@ -10,16 +10,16 @@ GitHub: https://github.com/arx/ArxLibertatis
 ### Why is Mac Source Ports doing a build of this port?
 The port does not release Mac builds
 
-### Versioning/Release strategy:
+### Versioning/Release strategy
 Numbered release versions
 
-### Build System: 
+### Build System
 Cmake
 
-### Language(s):
+### Language(s)
 C/C++
 
-### Homebrew Requirements:
+### Homebrew Requirements
 
 ```
 brew install cmake boost freetype sdl2 libepoxy qt5 cppunit glm openal-soft
@@ -30,7 +30,7 @@ Granted it seems to build without `libepoxy` or `cppunit`. I assume `qt5` is rea
 ### Data situation
 Files go in `~/Library/Application Support/ArxLibertatis`
 
-### Notes:
+### Notes
 This one is actually pretty simple - I'm guessing since someone also makes a command line version for Homebrew, the work of finding the data in `Application Support` has already in place. Everything is down to one executable and once I got it in a faux bundle (no info.plist) the scripts took over.
 
 One issue is that the localization placeholder strings show up in the settings screen and I'm not sure why. Their instructions don't mention anything about needing to build differently but they might be out of date. 
