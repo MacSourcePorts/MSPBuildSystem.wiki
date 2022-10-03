@@ -38,6 +38,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [uHexen2](uHexen2) (*Hexen II*)
 * [The Ur-Quan Masters](uqm) (*Star Control II*)
 * [vkQuake](vkQuake) (*Quake*)
+* [wrathplaces](wrathplaces) (*WRATH: Aeon of Ruin*)
 * [yquake2](yquake2) (*Quake II*)
 
 
