@@ -1,4 +1,4 @@
-Source Port: Serious-Engine (not a MSP port yet)
+Source Port: Serious-Engine
 
 Game(s): *Serious Sam: The First Encounter*, *Serious Sam: The Second Encounter*
 
@@ -10,7 +10,7 @@ MSP GitHub: https://github.com/MacSourcePorts/Serious-Engine
 
 #
 ### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all. But even then we haven't figured this one out all the way.
+The port did not offer Mac builds at all. 
 
 ### Build System
 Cmake
@@ -19,16 +19,25 @@ Cmake
 C/C++
 
 ### Homebrew Requirements
-unclear
+`brew install sdl2 libogg libvorbis` 
 
 ### Data situation
-Also unclear
+Needs data to be in `~/Library/Application Support/Serious-Engine/serioussamfe` for First Encounter, and `~/Library/Application Support/Serious-Engine/serioussamse` for Second Encounter. Also has different builds for the different games.
 
 ### Notes
-So I'm not sure what the deal is with this yet. I haven't sussed out what's involved yet with the game data - it builds on macOS and all but when you try and start a game it's looking for files in particular places and it tries to start levels with filenames that don't match anything I have from GOG, so something's going on. 
+After noticing someone posting working builds, albeit unsigned loose executables, I finally figured out the deal. Those loose executables worked as long as they were in the Bin subfolder of the game data. 
 
-Complicating things is months ago I kinda sorta had it running but things like doors weren't working, etc. 
+To get the game to bundle I had to figure out how to have it load the dylibs it needs (`libEntites.dylib`, `libGame.dylib` and `libShaders.dylib`) from the app bundle but load all the other files elsewhere. 
 
-And yet the existence of scripts with names like `build-macarm.sh` and `build-mac64.sh` imply someone either has it working on Apple Silicon and/or Intel or at least tried to. Like a lot of source ports the documentation and/or releases are for Windows and Linux and not Mac. 
+Also, like wrathplaces, it loads in the ogg/vorbis libraries but does not link to it so you have to have them there, lipo'd and signed, but since they're not linked in `dylibbundler` doesn't grab them for you. 
 
-I do want to get this one working since these would be cool additions but it may require more work. 
+These libraries are, for right now, in the Resources folder which is what the SDL method `SDL_GetBasePath()` returns but that's not best practice. But for now I'm using it since I suck with strings in C/C++.
+
+### MSP Fork Differences
+
+```
+Sources/Engine/Base/Unix/UnixDynamicLoader.cpp
+Sources/Engine/Engine.cpp
+Sources/Engine/Entities/EntityClass.cpp
+Sources/SeriousSam/SeriousSam.cpp
+```
