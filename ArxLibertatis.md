@@ -23,6 +23,7 @@ C/C++
 
 ```
 brew install cmake boost freetype sdl2 libepoxy qt5 cppunit glm openal-soft
+brew install --cask inkscape
 ```
 
 Granted it seems to build without `libepoxy` or `cppunit`. I assume `qt5` is really `qt@5`
