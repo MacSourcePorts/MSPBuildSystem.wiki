@@ -79,8 +79,8 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * Fallout 2 CE [[github](https://github.com/alexbatalov/fallout2-ce)] (*Fallout 2*)
 * [Exult](http://exult.sourceforge.net/) [[github](http://prdownloads.sourceforge.net/exult/exult-1.8.tar.gz)] (*Ultima VII*, *Ultima VII Part Two*)
 * [vcmi](https://vcmi.eu) [[github](https://github.com/vcmi/vcmi)] (*Heroes of Might and Magic III*)
-* [OpenMW](https://openmw.org/)[[gitlab](https://gitlab.com/OpenMW/openmw)] (*The Elder Scrolls III: Morrowind*)
-* [Sonic-Mania-Decompilation / RSDKv5-Decompilation][[github](https://github.com/Sappharad/Sonic-Mania-Decompilation)] (*Sonic Mania*)
+* [OpenMW](https://openmw.org/) [[gitlab](https://gitlab.com/OpenMW/openmw)] (*The Elder Scrolls III: Morrowind*)
+* Sonic-Mania-Decompilation/RSDKv5-Decompilation [[github](https://github.com/Sappharad/Sonic-Mania-Decompilation)] (*Sonic Mania*)
 
 ## Ports we're not currenly building
 * [fallout2-ce](fallout2-ce) (the project now makes its own builds)
