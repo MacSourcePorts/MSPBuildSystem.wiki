@@ -15,12 +15,7 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Asks for the location of the data on first run. |
-
-### Homebrew Requirements
-
-```
-brew install sdl2 sdl2_mixer libpng
-```
+| Homebrew Requirements | ```brew install sdl2 sdl2_mixer libpng```|
 
 ### Notes
 So, here's the deal. 
