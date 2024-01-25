@@ -15,13 +15,6 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Asks for the location of the data on first run. |
-Source Port: augustus
-
-Game(s): 
-
-Homepage: https://github.com/Keriew/augustus
-
-GitHub: https://github.com/Keriew/augustus
 
 ### Homebrew Requirements
 
