@@ -25,8 +25,6 @@ brew install --cask inkscape
 
 Granted it seems to build without `libepoxy` or `cppunit`. I assume `qt5` is really `qt@5`
 
-### Data situation
-
 ### Notes
 This one is actually pretty simple - I'm guessing since someone also makes a command line version for Homebrew, the work of finding the data in `Application Support` has already in place. Everything is down to one executable and once I got it in a faux bundle (no info.plist) the scripts took over.
 
