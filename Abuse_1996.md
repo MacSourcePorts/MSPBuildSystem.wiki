@@ -15,12 +15,8 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Comes with full game data |
+| Homebrew Requirements | ```brew install cmake sdl2 sdl_mixer``` |
 
-### Homebrew Requirements:
-
-```
-brew install cmake sdl2 sdl_mixer
-```
 ### Notes:
 The port was trying to save to a location inside the app bundle which wasn't working, so I modified the code using `SDL_GetPrefPath` to save games and the config to `~/Library/Application Support/abuse`. Turns out you can null out the org and it skips it.
 
