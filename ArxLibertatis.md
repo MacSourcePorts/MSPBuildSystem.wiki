@@ -1,23 +1,20 @@
-Source Port: **Arx Libertatis**
-
-Game(s): *Arx Fatalis*
-
-Homepage: https://arx-libertatis.org
-
-GitHub: https://github.com/arx/ArxLibertatis
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port does not release Mac builds
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | ArxLibertatis |
+| Game(s) | *Arx Fatalis* |
+| Homepage  | https://arx-libertatis.org |
+| Source Code | https://github.com/arx/ArxLibertatis |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [No official Mac support](glossary#no-official-mac-support) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Files go in `~/Library/Application Support/ArxLibertatis` |
 
 ### Homebrew Requirements
 
@@ -29,7 +26,6 @@ brew install --cask inkscape
 Granted it seems to build without `libepoxy` or `cppunit`. I assume `qt5` is really `qt@5`
 
 ### Data situation
-Files go in `~/Library/Application Support/ArxLibertatis`
 
 ### Notes
 This one is actually pretty simple - I'm guessing since someone also makes a command line version for Homebrew, the work of finding the data in `Application Support` has already in place. Everything is down to one executable and once I got it in a faux bundle (no info.plist) the scripts took over.
