@@ -1,33 +1,22 @@
-Source Port: bstone
-
-Game(s): *Blake Stone: Aliens of Gold*, *Blake Stone: Planet Strike*
-
-Homepage: https://bibendovsky.github.io/bstone/
-
-GitHub: https://github.com/bibendovsky/bstone
-
-MSP GitHub: https://github.com/MacSourcePorts/bstone
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all.
-
-### Versioning/Release strategy
-Versioned release numbers 
-
-### Build System
-CMake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 
-```
-### Data situation
-Looks for data in `/Users/tomkidd/Library/Application Support/bibendovsky/bstone`
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | bstone |
+| Game(s) | *Blake Stone: Aliens of Gold*, *Blake Stone: Planet Strike* |
+| Homepage  | https://bibendovsky.github.io/bstone/ |
+| Source Code | https://github.com/bibendovsky/bstone |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/bstone |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [Official Mac support, no builds](glossary#official-mac-support-no-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Looks for data in `~/Library/Application Support/bibendovsky/bstone` |
+| Homebrew Requirements | ```brew install sdl2```|
 
 ### Notes
 The port was already using an `Application Support` directory for saving preferences, scores, etc. so it wasn't too hard to find the spot that's gathering the search paths for data and add that directory to it. 
