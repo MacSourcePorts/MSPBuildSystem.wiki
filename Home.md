@@ -4,6 +4,8 @@ This is a repo of notes related to the various projects built by Mac Source Port
 
 ## General notes
 * [Setting up development system](setup)
+* [Glossary](glossary)
+
 
 ## Port notes
 * [Abuse_1996](Abuse_1996) (*Abuse*)
