@@ -1,28 +1,21 @@
-Source Port: Serious-Engine
-
-Game(s): *Serious Sam: The First Encounter*, *Serious Sam: The Second Encounter*
-
-Homepage: https://github.com/ptitSeb/Serious-Engine
-
-GitHub: https://github.com/ptitSeb/Serious-Engine
-
-MSP GitHub: https://github.com/MacSourcePorts/Serious-Engine
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all. 
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-`brew install sdl2 libogg libvorbis` 
-
-### Data situation
-Needs data to be in `~/Library/Application Support/Serious-Engine/serioussamfe` for First Encounter, and `~/Library/Application Support/Serious-Engine/serioussamse` for Second Encounter. Also has different builds for the different games.
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | Serious-Engine |
+| Game(s) | *Serious Sam: The First Encounter*, *Serious Sam: The Second Encounter* |
+| Homepage  | https://github.com/ptitSeb/Serious-Engine |
+| Source Code | https://github.com/ptitSeb/Serious-Engine |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/Serious-Engine |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [No releases](glossary#no-releases) |
+| Mac Support Status | [No official Mac support](glossary#no-official-mac-support) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Needs data to be in `~/Library/Application Support/Serious-Engine/serioussamfe` for First Encounter, and `~/Library/Application Support/Serious-Engine/serioussamse` for Second Encounter. Also has different builds for the different games. |
+| Homebrew Requirements | ```brew install sdl2 libogg libvorbis```|
 
 ### Notes
 After noticing someone posting working builds, albeit unsigned loose executables, I finally figured out the deal. Those loose executables worked as long as they were in the Bin subfolder of the game data. 
