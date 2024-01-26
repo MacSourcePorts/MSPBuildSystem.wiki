@@ -1,33 +1,22 @@
-Source Port: shockolate
-
-Game(s): *System Shock*
-
-Homepage: https://github.com/Interrupt/systemshock
-
-GitHub: https://github.com/Interrupt/systemshock
-
-MSP GitHub: https://github.com/MacSourcePorts/systemshock
-
-#
-### Why is Mac Source Ports doing a build of this port?
-This port didn't offer a Mac app bundle.
-
-### Versioning/Release strategy
-Numbered release versions but the most recent one is pretty old (2019)
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 sdl2_mixer
-```
-### Data situation
-Data goes in `/Users/tomkidd/Library/Application Support/systemshock/res`
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | shockolate |
+| Game(s) | *System Shock* |
+| Homepage  | https://github.com/Interrupt/systemshock |
+| Source Code | https://github.com/Interrupt/systemshock |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/systemshock |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn't do App Bundles](glossary#project-doesnt-do-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned but outdated releases](glossary#versioned-but-outdated-releases) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Data goes in `/Users/tomkidd/Library/Application Support/systemshock/res` |
+| Homebrew Requirements | ```brew install sdl2 sdl2_mixer```|
 
 ### Notes
 I had to (just now) modify the CMakeLists.txt to remove the check to make sure SDL2_Mixer was 2.0.4 or higher. Looks like SDL2 2.0.4 was the last version for a long time but 2.5 and beyond (currently 2.6.1) were released within the last two weeks. The check should work but (since 2.6.1 > 2.0.4) but it's not for some reason. 
