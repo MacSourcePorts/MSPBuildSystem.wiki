@@ -1,31 +1,21 @@
-Source Port: RBDoom3BFG
-
-Game(s): *DOOM 3: BFG Edition*
-
-Homepage: https://github.com/RobertBeckebans/RBDOOM-3-BFG
-
-GitHub: https://github.com/RobertBeckebans/RBDOOM-3-BFG
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all.
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install cmake sdl2 openal-soft ffmpeg
-```
-### Data situation
-Looks in `~/Library/Application Support/RBDOOM-3-BFG/` for data
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | RBDOOM-3-BFG |
+| Game(s) | *DOOM 3: BFG Edition* |
+| Homepage  | https://github.com/RobertBeckebans/RBDOOM-3-BFG |
+| Source Code | https://github.com/RobertBeckebans/RBDOOM-3-BFG |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [](glossary#) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Looks in `~/Library/Application Support/RBDOOM-3-BFG/` for data |
+| Homebrew Requirements | ```brew install cmake sdl2 openal-soft ffmpeg```|
 
 ### Notes
 This one is simple enough
