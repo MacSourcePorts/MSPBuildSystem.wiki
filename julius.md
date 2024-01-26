@@ -1,31 +1,21 @@
-Source Port: julius
-
-Game(s): *Caesar III*
-
-Homepage: https://github.com/bvschaik/julius
-
-GitHub: https://github.com/bvschaik/julius
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port does make a Mac build but it's Intel-only and unsigned
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 sdl2_mixer libpng
-```
-### Data situation
-Asks for the location of the data on first run. 
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | julius |
+| Game(s) | *Caesar III* |
+| Homepage  | https://github.com/bvschaik/julius |
+| Source Code | https://github.com/bvschaik/julius |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Port Type | [Recreated Source Code](glossary#recreated-source-code) |
+| Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned but outdated releases](glossary#versioned-but-outdated-releases) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Asks for the location of the data on first run. |
+| Homebrew Requirements | ```brew install sdl2 sdl2_mixer libpng```|
 
 ### Notes:
 So, here's the deal. 
