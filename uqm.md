@@ -1,31 +1,23 @@
-Source Port: The Ur-Quan Masters
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | The Ur-Quan Masters (uqm) |
+| Game(s) | *Star Control II: The Ur-Quan Masters* |
+| Homepage  | http://sc2.sourceforge.net/ |
+| Source Code | http://sc2.sourceforge.net/downloads.php |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/uqm |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases from inactive project](glossary#versioned-releases-from-inactive-project) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Inactive](glossary#inactive) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Included, full game (data is public domain) |
+| Homebrew Requirements | ```brew install sdl2 libogg libvorbis libpng libvorbisfile```|
 
-Game(s): *Star Control II: The Ur-Quan Masters*
-
-Homepage: http://sc2.sourceforge.net
-
-GitHub: http://sc2.sourceforge.net/downloads.php
-
-MSP GitHub: https://github.com/MacSourcePorts/uqm
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all.
-
-### Versioning/Release strategy
-Version numbers but very infrequent releases (latest version, 0.8, was first one in a decade)
-
-### Build System
-Proprietary
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 libogg libvorbis libpng libvorbisfile
-```
 ### Data situation
 Game is free/public domain, can be built to be full game. Data can be found on the downloads page above in the form of three .uqm files. They can be put in the `dist-packages` folder which is excluded from git. 
 
@@ -43,4 +35,4 @@ src/libs/mikmod/mikmod.h
 src/libs/mikmod/mikmod_internals.h
 ```
 
-Thia one is a good candidate to remain a fork because it rarely updates and it isn't on GitHub.
+This one is a good candidate to remain a fork because it rarely updates and it isn't on GitHub.
