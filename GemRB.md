@@ -1,31 +1,21 @@
-Source Port: GemRB
-
-Game(s): *Baldur's Gate*, *Baldur's Gate II* and *Icewind Dale*
-
-Homepage: https://gemrb.org
-
-GitHub: https://github.com/gemrb/gemrb
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port does make a Mac build but it's Intel-only and unsigned
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 python@3.9
-```
-### Data situation
-The gam launches a Cocoa window that allows the user to choose what game data to use. 
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | gemrb |
+| Game(s) | *Baldur's Gate*, *Baldur's Gate II* and *Icewind Dale* |
+| Homepage  | https://gemrb.org/ |
+| Source Code | https://github.com/gemrb/gemrb |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Port Type | [Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
+| Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | The gam launches a Cocoa window that allows the user to choose what game data to use.  |
+| Homebrew Requirements | ```brew install sdl2 python@3.9```|
 
 ### Notes
 This port uses a number of plugins compiled into UNIX `.so` files, a common denominator for both the Linux and macOS builds. Because there is not a Universal concept for `.so` files like there is for `.dylib` files on macOS, I originally modified the code to look for the files in `x86_64` and `arm64` subdirectories in the app bundle in order to be a Universal 2 app.
