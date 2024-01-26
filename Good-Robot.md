@@ -1,33 +1,22 @@
-Source Port: Good-Robot
-
-Game(s): *Good Robot*
-
-Homepage: https://pyrodactyl.com/good-robot/
-
-GitHub: https://github.com/arvindrajayadav/Good-Robot
-
-MSP GitHub: https://github.com/MacSourcePorts/Good-Robot
-
-#
-### Why is Mac Source Ports doing a build of this port?
-This game is not otherwise available on the Mac
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System: 
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl boost glew freetype freealut devil
-```
-### Data situation
-Looks for data in `~/Library/Application Support/Good-Root/`
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | Good-Robot |
+| Game(s) | *Good Robot* |
+| Homepage  | https://pyrodactyl.com/good-robot/ |
+| Source Code | https://github.com/arvindrajayadav/Good-Robot |
+| MSP Fork | https://github.com/MacSourcePorts/Good-Robot |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [No releases](glossary#no-releases) |
+| Mac Support Status | [No Mac support provided](glossary#no-mac-support-provided) |
+| Project Status | [Inactive](glossary#inactive) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Looks for data in `~/Library/Application Support/Good-Robot/` |
+| Homebrew Requirements | ```brew install sdl boost glew freetype freealut devil```|
 
 ### Notes
 This mostly worked out of the box, except I had to tweak one of the shader scripts for the in-game characters. Then I had to do work to be able to use `Application Support` instead of everything in the same directory as the executable. Also neutered Steam support.
