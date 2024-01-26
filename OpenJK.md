@@ -1,34 +1,22 @@
-Source Port: OpenJK/OpenJO
-
-Game(s): *Jedi Knight II: Jedi Outcast, Jedi Knight: Jedi Academy*
-
-Homepage: https://github.com/JACoders/OpenJK
-
-GitHub: https://github.com/JACoders/OpenJK
-
-MSP GitHub: https://github.com/MacSourcePorts/OpenJK
-
-#
-### Why is Mac Source Ports doing a build of this port?
-This port, or its users at least, requested it. 
-
-### Versioning/Release strategy
-None. Latest code only.
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-None. Like most ioquake3-derived ports it just needs its own SDL
-
-### Data situation
-OpenJK Data goes in `/Users/tomkidd/Library/Application Support/OpenJK`
-OpenJO Data goes in `/Users/tomkidd/Library/Application Support/OpenJO`
-
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | OpenJK/OpenJO |
+| Game(s) | *Jedi Knight II: Jedi Outcast, Jedi Knight: Jedi Academy* |
+| Homepage  | https://github.com/JACoders/OpenJK |
+| Source Code | https://github.com/MacSourcePorts/OpenJK |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/OpenJK |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Releases based off latest code](glossary#releases-based-off-latest-code) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | OpenJK Data goes in `/Users/tomkidd/Library/Application Support/OpenJK` OpenJO Data goes in `/Users/tomkidd/Library/Application Support/OpenJO` |
+| Homebrew Requirements |None. Like most ioquake3-derived ports it just needs its own SDL|
 ### Notes
 The `macsourceports_universal2.sh` script makes three apps from two projects from one repo. 
 
