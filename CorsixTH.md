@@ -1,23 +1,20 @@
-Source Port: CorsixTH
-
-Game(s): *Theme Hospital*
-
-Homepage: https://corsixth.com/
-
-GitHub: https://github.com/CorsixTH/CorsixTH
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port does make a Mac build but it's Intel-only and unsigned
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++/Lua
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | CorsixTH |
+| Game(s) | *Theme Hospital* |
+| Homepage  | https://corsixth.com/ |
+| Source Code | https://github.com/CorsixTH/CorsixTH |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Port Type | [Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
+| Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++/Lua |
+| Data Situation | Asks for location of data on first run |
 
 ### Homebrew Requirements
 
@@ -35,8 +32,6 @@ luarocks install luasec OPENSSL_DIR=/opt/Homebrew/opt/openssl
 /usr/local/bin/luarocks install luasec OPENSSL_DIR=/usr/local/opt/openssl
 
 ```
-### Data situation
-Asks for location of data on first run
 
 ### Notes
 So this one uses Lua and LuaRocks, which seems to be a Homebrew-like package manager for Lua. So you not only need to install Lua and LuaRocks via Homebrew but then you need to use LuaRocks to install some other packages. 
