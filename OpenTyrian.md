@@ -1,31 +1,22 @@
-Source Port: OpenTyrian
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | opentyrian |
+| Game(s) | *Tyrian* |
+| Homepage  | https://github.com/opentyrian/opentyrian/wiki |
+| Source Code | https://github.com/opentyrian/opentyrian |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSO Fork | https://github.com/MacSourcePorts/opentyrian |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [No official Mac support](glossary#no-official-mac-support) |
+| Project Status | [Active](glossary#active) |
+| Build System | Make |
+| Programming Language(s) | C/C++ |
+| Homebrew Requirements | ```brew install sdl2 sdl2_net pkg_config```|
 
-Game(s): *Tyrian*
-
-Homepage: https://github.com/opentyrian/opentyrian
-
-GitHub: https://github.com/opentyrian/opentyrian
-
-MSP GitHub: https://github.com/MacSourcePorts/opentyrian
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all.
-
-### Versioning/Release strategy
-Numbered release versions
-
-### Build System
-Make
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 sdl2_net pkg_config
-```
 ### Data situation
 The data can be found at
 
