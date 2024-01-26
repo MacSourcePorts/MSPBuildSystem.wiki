@@ -18,7 +18,6 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [dhewm3](dhewm3) (*DOOM 3*)
 * [disasteroids3d](disasteroids3d) (*Disasteroids 3D*)
 * [DXX-Rebirth](DXX-Rebirth) (*Descent*, *Descent II*)
-* [ECWolf](ECWolf) (*Wolfenstein 3-D*, *Spear of Destiny*)
 * [EDuke32](EDuke32) (*Ion Fury*)
 * [fheroes2](fheroes2) (*Heroes of Might and Magic II*)
 * [GemRB](GemRB) (*Baldur's Gate*, *Baldur's Gate II*, *Icewind Dale*)
@@ -78,16 +77,14 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [RVGL](https://rvgl.org/) [no source] (*Re-Volt*) *Ad Hoc Signed*
 * [RuneLite](https://runelite.net/) [[github](https://github.com/runelite)] (*Old School Runescape*)
 * [*Unreal Tournament*](https://www.oldunreal.com/) [no source]
+* Fallout 1 CE [[github](https://github.com/alexbatalov/fallout1-ce)] (*Fallout 1*)
 * Fallout 2 CE [[github](https://github.com/alexbatalov/fallout2-ce)] (*Fallout 2*)
 * [Exult](http://exult.sourceforge.net/) [[github](http://prdownloads.sourceforge.net/exult/exult-1.8.tar.gz)] (*Ultima VII*, *Ultima VII Part Two*)
 * [vcmi](https://vcmi.eu) [[github](https://github.com/vcmi/vcmi)] (*Heroes of Might and Magic III*)
 * [OpenMW](https://openmw.org/) [[gitlab](https://gitlab.com/OpenMW/openmw)] (*The Elder Scrolls III: Morrowind*)
 * Sonic-Mania-Decompilation/RSDKv5-Decompilation [[github](https://github.com/Sappharad/Sonic-Mania-Decompilation)] (*Sonic Mania*)
-
-## Ports we're not currenly building
-* [fallout2-ce](fallout2-ce) (the project now makes its own builds)
-* [vcmi](vcmi) (project now makes is own ad hoc signed builds)
-
+* [ECWolf](http://maniacsvault.net/ecwolf/) [[bitbucket](https://bitbucket.org/ecwolf/ecwolf)] (*Wolfenstein 3-D*, *Spear of Destiny*)
+* [vcmi](https://vcmi.eu/) [[github](https://github.com/vcmi/vcmi)] (*Heroes of Might and Magic III*)
 
 ## Warnings
 GemRB: as of 8/10/2022, the CMake files for GemRB in the master branch were modifying the identifier of my SDL2 libraries. The issue was that they were being changed to `@loader_path/../Frameworks/libSDL2.dylib` and this causes dylibbundler to get stuck. 
