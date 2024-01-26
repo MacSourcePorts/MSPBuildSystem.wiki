@@ -1,27 +1,21 @@
-Source Port: wrathplaces
-
-Game(s): *WRATH: Aeon of Ruin*
-
-Homepage: http://www.wrath.game
-
-GitHub: https://github.com/atsb/wrathplaces
-
-MSP GitHub: https://github.com/MacSourcePorts/wrathplaces
-
-#
-### Build System: 
-Make
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-
-```
-brew install sdl2 ogg vorbis vorbisfile vorbisenc freetype libpng libjpeg
-```
-### Data situation
-Needs to have the `kp1` directory from *WRATH* in the same directory as `wrathplaces.app`
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | wrathplaces |
+| Game(s) | *WRATH: Aeon of Ruin* |
+| Homepage  | https://github.com/atsb/wrathplaces |
+| Source Code | https://github.com/atsb/wrathplaces |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| Port Type | [Original Source Code](glossary#original-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned releases](glossary#versioned-releases) |
+| Mac Support Status | [Project uses our builds](glossary#project-uses-our-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | Make |
+| Programming Language(s) | C/C++ |
+| Data Situation | Needs to have the `kp1` directory from *WRATH* in the same directory as `wrathplaces.app` |
+| Homebrew Requirements | ```brew install sdl2 ogg vorbis vorbisfile vorbisenc freetype libpng libjpeg```|
 
 ### Notes
 Had to do a little tweaking for this one. 
