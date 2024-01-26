@@ -1,30 +1,27 @@
-Source Port: R.E.L.I.V.E.
-
-Game(s): *Oddworld: Abe's Oddysee, Oddworld: Abe's Exoddus*
-
-Homepage: https://aliveteam.github.io/
-
-GitHub: https://github.com/AliveTeam/alive_reversing
-
-MSP GitHub: https://github.com/MacSourcePorts/alive_reversing
-
-#
-### Why is Mac Source Ports doing a build of this port?
-The port did not offer Mac builds at all. 
-
-### Build System
-Cmake
-
-### Language(s)
-C/C++
-
-### Homebrew Requirements
-`brew install sdl2` 
-
-### Data situation
-Needs data to be in `~/Library/Application Support/Serious-Engine/serioussamfe` for First Encounter, and `~/Library/Application Support/Serious-Engine/serioussamse` for Second Encounter. Also has different builds for the different games.
+### Information
+|  |  |
+| ------------- | ------------- |
+| Source Port  | R.E.L.I.V.E. (alive_reversing) |
+| Game(s) | *Oddworld: Abe's Oddysee*, *Oddworld: Abe's Exoddus* |
+| Homepage  | https://aliveteam.github.io/ |
+| Source Code | https://github.com/AliveTeam/alive_reversing |
+| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/alive_reversing |
+| Port Type | [Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
+| Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
+| Source Code Strategy | [Source available](glossary#source-available) |
+| Projct Release Strategy | [Versioned but outdated releases](glossary#versioned-but-outdated-releases) |
+| Mac Support Status | [Official Mac support and builds](glossary#official-mac-support-and-builds) |
+| Project Status | [Active](glossary#active) |
+| Build System | CMake |
+| Programming Language(s) | C/C++ |
+| Data Situation | Needs data to be in `~/Library/Application Support/Serious-Engine/Oddworld/AO` for Abe's Odyssee, and `~/Library/Application Support/Oddworld/AO` for Abe's Exoddus. Also has different builds for the different games. |
+| Homebrew Requirements | ```brew install sdl2```|
 
 ### Notes
+
+(are these for Serious Engine?)
+
 After noticing someone posting working builds, albeit unsigned loose executables, I finally figured out the deal. Those loose executables worked as long as they were in the Bin subfolder of the game data. 
 
 To get the game to bundle I had to figure out how to have it load the dylibs it needs (`libEntites.dylib`, `libGame.dylib` and `libShaders.dylib`) from the app bundle but load all the other files elsewhere. 
