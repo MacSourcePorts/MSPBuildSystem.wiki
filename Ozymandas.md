@@ -1,0 +1,1 @@
+The short version is this project's intent is to be a modification of the augustus/julius projects but for the game *Pharaoh* and its expansion. However last time I checked it did not work. I'll look into it again in the future.
