@@ -12,11 +12,13 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [ArxLibertatis](ArxLibertatis) (*Arx Fatalis*)
 * [augustus](augustus) (*Caesar III*)
 * [bstone](bstone) (*Blake Stone: Aliens of Gold*, *Blake Stone: Planet Strike*)
+* [Commander‐Genius](Commander‐Genius) (*Commander Keen* games)
 * [CorsixTH](CorsixTH) (*Theme Hospital*)
 * [dethrace](dethrace) (*Carmageddon*)
 * [DevilutionX](DevilutionX) (*Diablo*)
 * [dhewm3](dhewm3) (*DOOM 3*)
 * [disasteroids3d](disasteroids3d) (*Disasteroids 3D*)
+* [DOOM 64 EX+](DOOM64EXPlus) (*DOOM 64*)
 * [DXX-Rebirth](DXX-Rebirth) (*Descent*, *Descent II*)
 * [EDuke32](EDuke32) (*Ion Fury*)
 * [fheroes2](fheroes2) (*Heroes of Might and Magic II*)
@@ -28,6 +30,10 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [jk2mv](jk2mv) (*Jedi Knight II: Jedi Outcast* multiplayer)
 * [julius](julius) (*Caesar III*)
 * [Maelstrom](Maelstrom) (*Maelstrom*)
+* [NakedAVP](NakedAVP) (*Aliens versus Predator*)
+* [New Breed Software ports](New-Breed-Software-ports) (*Bug Squish*, *Circus Linux!*, *Defendguin*, *Entombed!*, *Gem Drop X*, *Mad Bomber*, *Vectroids*)
+* [OpenEnroth](OpenEnroth) (*Might and Magic VII*)
+* [OpenGothic](OpenGothic) (*Gothic II*)
 * [OpenJazz](OpenJazz) (*Jazz Jackrabbit*)
 * [OpenJK/OpenJO](OpenJK) (*Jedi Knight II: Jedi Outcast* single player, *Jedi Knight: Jedi Academy*)
 * [OpenJKDF2](OpenJKDF2) (*Jedi Knight: Dark Forces II*)
@@ -35,6 +41,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [OpenTyrian](OpenTyrian) (*Tyrian*)
 * [OpenTyrian2000](OpenTyrian2000) (*Tyrian 2000*)
 * [OpenXcom](OpenXcom) (*X-COM: UFO Defense*, *X-COM: Terror from the Deep*)
+* [Ozymandas](Ozymandas) (*Pharaoh*)
 * [RBDOOM-3-BFG](RBDoom3BFG) (*DOOM 3: BFG Edition*)
 * [Serious-Engine](Serious-Engine) (*Serious Sam: The First Encounter*, *Serious Sam: The Second Encounter*)
 * [ReflectionHLE](ReflectionHLE) (*Catacomb 3-D*, *Catacomb Abyss*, *Catacomb Armageddon*, *Catacomb Apocalypse*)
@@ -43,22 +50,20 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [RigelEngine](RigelEngine) (*Duke Nukem II*)
 * [rottexpr](rottexpr) (*Rise of the Triad*)
 * [shockolate](shockolate) (*System Shock*)
+* [TenhauserGate](TenhauserGate) (*Homeworld*)
 * [uHexen2](uHexen2) (*Hexen II*)
 * [The Ur-Quan Masters](uqm) (*Star Control II*)
 * [vkQuake](vkQuake) (*Quake*)
 * [wrathplaces](wrathplaces) (*WRATH: Aeon of Ruin*)
+* [Xash3D-FWGS](xash3d-fwgs) (*Half-Life*, *Half-Life: Opposing Force*, *Half-Life: Blue Shift*)
 * [yquake2](yquake2) (*Quake II*)
 
 
 ## Extra notes
 * vkQuake at one point had issues running from the app bundle. Need to figure out what's going on there. 
-* ETLegacy: did not make a MSP build, offered help in the form of the Daggolin-derived entry point logic for id Tech 3 ports on Apple Silicon
 * *World of Padman*: Project builds for Universal 2 but can't connect to most live servers. Reasons unknown.
-* *Daikatana*: This fork lives on my personal account as a private thing, need to figure out what the deal was on the latest compiling version on Intel Mac. 
-* *Ion Fury*: has serious performance issues on my M1 MBP that it's not having on my M1 Mini. Needs further investigation.
 * shockolate: Need to make it use `MSPUtils` for path discovery
 * rottexpr: Need to make it use `MSPUtils` for path discovery
-* ECWolf: needs PAToken from tomkidd account, check to see if I have that written down before making a new one. Also we should link to their Universal 1 port
 * iortcw: We should link to their Universal 1 port
 
 ## Third Party Ports
