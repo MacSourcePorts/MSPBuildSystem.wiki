@@ -67,29 +67,29 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * iortcw: We should link to their Universal 1 port
 
 ## Third Party Ports
-* Raze [[github](https://github.com/coelckers/Raze)] (*Duke Nukem 3D* and other Build engine games)
-* [GZDoom/ZDoom](https://zdoom.org/) [[github](https://github.com/coelckers/gzdoom)] (*DOOM* and other id Tech 1 games)
 * [Aleph One](https://alephone.lhowon.org/) [[github](https://github.com/Aleph-One-Marathon)] (*Marathon* trilogy of games)
-* [OpenTTD](https://www.openttd.org/) [[github](https://github.com/OpenTTD/OpenTTD)] (*OpenTTD*/*Transport Tycoon Deluxe*)
 * *Bugdom* [[github](https://github.com/jorio/Bugdom)]
-* *Otto Matic* [[github](https://github.com/jorio/OttoMatic)]
-* *Nanosaur* [[github](https://github.com/jorio/Nanosaur)]
-* *Mighty Mike* [[github](https://github.com/jorio/MightyMike)] 
 * *Cro-Mag Rally* [[github](https://github.com/jorio/CroMagRally)] 
-* [*The Battle for Wesnoth*](https://www.wesnoth.org/) [[github](https://github.com/wesnoth/wesnoth)]
-* [OpenRA](https://www.openra.net/) [[github](https://github.com/OpenRA/OpenRA)] (*Command & Conquer*, *Red Alert*, *Dune 2000*)
-* [*Warzone 2100*](https://wz2100.net/) [[github](https://github.com/Warzone2100/warzone2100)] (Ad Hoc Signed)
-* [RVGL](https://rvgl.org/) [no source] (*Re-Volt*) *Ad Hoc Signed*
-* [RuneLite](https://runelite.net/) [[github](https://github.com/runelite)] (*Old School Runescape*)
-* [*Unreal Tournament*](https://www.oldunreal.com/) [no source]
+* [ECWolf](http://maniacsvault.net/ecwolf/) [[bitbucket](https://bitbucket.org/ecwolf/ecwolf)] (*Wolfenstein 3-D*, *Spear of Destiny*)
+* [Exult](http://exult.sourceforge.net/) [[github](http://prdownloads.sourceforge.net/exult/exult-1.8.tar.gz)] (*Ultima VII*, *Ultima VII Part Two*)
 * Fallout 1 CE [[github](https://github.com/alexbatalov/fallout1-ce)] (*Fallout 1*)
 * Fallout 2 CE [[github](https://github.com/alexbatalov/fallout2-ce)] (*Fallout 2*)
-* [Exult](http://exult.sourceforge.net/) [[github](http://prdownloads.sourceforge.net/exult/exult-1.8.tar.gz)] (*Ultima VII*, *Ultima VII Part Two*)
-* [vcmi](https://vcmi.eu) [[github](https://github.com/vcmi/vcmi)] (*Heroes of Might and Magic III*)
+* [GZDoom/ZDoom](https://zdoom.org/) [[github](https://github.com/coelckers/gzdoom)] (*DOOM* and other id Tech 1 games)
+* [OpenRA](https://www.openra.net/) [[github](https://github.com/OpenRA/OpenRA)] (*Command & Conquer*, *Red Alert*, *Dune 2000*)
+* [OpenTTD](https://www.openttd.org/) [[github](https://github.com/OpenTTD/OpenTTD)] (*OpenTTD*/*Transport Tycoon Deluxe*)
+* *Mighty Mike* [[github](https://github.com/jorio/MightyMike)] 
+* *Nanosaur* [[github](https://github.com/jorio/Nanosaur)]
 * [OpenMW](https://openmw.org/) [[gitlab](https://gitlab.com/OpenMW/openmw)] (*The Elder Scrolls III: Morrowind*)
+* *Otto Matic* [[github](https://github.com/jorio/OttoMatic)]
+* Raze [[github](https://github.com/coelckers/Raze)] (*Duke Nukem 3D* and other Build engine games)
+* [RuneLite](https://runelite.net/) [[github](https://github.com/runelite)] (*Old School Runescape*)
+* [RVGL](https://rvgl.org/) [no source] (*Re-Volt*) *Ad Hoc Signed*
 * Sonic-Mania-Decompilation/RSDKv5-Decompilation [[github](https://github.com/Sappharad/Sonic-Mania-Decompilation)] (*Sonic Mania*)
-* [ECWolf](http://maniacsvault.net/ecwolf/) [[bitbucket](https://bitbucket.org/ecwolf/ecwolf)] (*Wolfenstein 3-D*, *Spear of Destiny*)
+* [*The Battle for Wesnoth*](https://www.wesnoth.org/) [[github](https://github.com/wesnoth/wesnoth)]
+* [*Unreal Tournament*](https://www.oldunreal.com/) [no source]
 * [vcmi](https://vcmi.eu/) [[github](https://github.com/vcmi/vcmi)] (*Heroes of Might and Magic III*)
+* [*Warzone 2100*](https://wz2100.net/) [[github](https://github.com/Warzone2100/warzone2100)] (Ad Hoc Signed)
+
 
 ## Warnings
 GemRB: as of 8/10/2022, the CMake files for GemRB in the master branch were modifying the identifier of my SDL2 libraries. The issue was that they were being changed to `@loader_path/../Frameworks/libSDL2.dylib` and this causes dylibbundler to get stuck. 
