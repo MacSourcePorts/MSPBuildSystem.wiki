@@ -2,11 +2,10 @@
 |  |  |
 | ------------- | ------------- |
 | Source Port  | eduke32 |
-| Game(s) | *Ion Fury* (also other Build Engine games) |
+| Game(s) | *Ion Fury*, *Ion Fury: Aftershock* (also other Build Engine games) |
 | Homepage  | https://voidpoint.io/terminx/eduke32 |
 | Source Code | https://voidpoint.io/terminx/eduke32 |
-| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
-| MSP Fork | https://github.com/MacSourcePorts/eduke32 |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
 | Source Code Strategy | [Source available](glossary#source-available) |
@@ -19,7 +18,6 @@
 | Homebrew Requirements | ```brew install sdl2 libvpx```|
 
 ### Notes:
-Builds simply enough but it's having issues on my M1 Max MBP that it wasn't having on my M1 Mini. Needs further investigation, possibly more up to date code. 
+This one now builds off of the latest code from the developer with few modifications. Previously it was not building and I had it on an old commit that would build on Mac. Someone online told me the trick is to set `USE_MIMALLOC` to `0` and then it builds on the Mac just fine. And this became necessary because the existing version would not run the new Aftershock expansion to Ion Fury (and the way that worked, owning Aftershock changes the base Ion Fury files so it's not something you can just selectively apply). 
 
-### MSP Fork differences
-Too many to list. This project required a lot of work to build on Mac at all (it used to build fine) and it might be worth revisiting to see if the main project still has so many issues. 
+Still has the same old issue of needing 8-bpp modes on at least Apple Silicon but this is noted in the page on MSP.
