@@ -37,7 +37,6 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [OpenJazz](OpenJazz) (*Jazz Jackrabbit*)
 * [OpenJK/OpenJO](OpenJK) (*Jedi Knight II: Jedi Outcast* single player, *Jedi Knight: Jedi Academy*)
 * [OpenJKDF2](OpenJKDF2) (*Jedi Knight: Dark Forces II*)
-* [OpenRCT2](OpenRCT2) (*RollerCoaster Tycoon 2*)
 * [OpenTyrian](OpenTyrian) (*Tyrian*)
 * [OpenTyrian2000](OpenTyrian2000) (*Tyrian 2000*)
 * [OpenXcom](OpenXcom) (*X-COM: UFO Defense*, *X-COM: Terror from the Deep*)
@@ -89,6 +88,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * *Nanosaur* [[github](https://github.com/jorio/Nanosaur)]
 * *Nanosaur II: Hatchling* [[github](https://github.com/jorio/Nanosaur2)]
 * [OpenMW](https://openmw.org/) [[gitlab](https://gitlab.com/OpenMW/openmw)] (*The Elder Scrolls III: Morrowind*)
+* [OpenRCT2](https://openrct2.org/) [[github](https://github.com/OpenRCT2/OpenRCT2/)] (*RollerCoaster Tycoon 2*)
 * [osu!(lazer)](https://osu.ppy.sh/home) [[github](https://github.com/ppy/osu)] (*osu!*)
 * *Otto Matic* [[github](https://github.com/jorio/OttoMatic)]
 * [Project Magma](https://projectmagma.net/) [no source] (*Myth II: Soulblighter*)
