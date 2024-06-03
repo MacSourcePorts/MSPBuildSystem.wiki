@@ -54,7 +54,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [The Ur-Quan Masters](uqm) (*Star Control II*)
 * [vkQuake](vkQuake) (*Quake*)
 * [wrathplaces](wrathplaces) (*WRATH: Aeon of Ruin*)
-* [Xash3D-FWGS](xash3dE2%80%90fwgs) (*Half-Life*, *Half-Life: Opposing Force*, *Half-Life: Blue Shift*)
+* [Xash3D-FWGS](https://github.com/MacSourcePorts/MSPBuildSystem/wiki/xash3d-fwgs) (*Half-Life*, *Half-Life: Opposing Force*, *Half-Life: Blue Shift*)
 * [yquake2](yquake2) (*Quake II*)
 
 
