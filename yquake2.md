@@ -4,7 +4,7 @@
 | Source Port  | yquake2 |
 | Game(s) | *Quake II* |
 | Homepage  | https://www.yamagi.org/quake2/ |
-| Source Code | https://github.com/yquake2/yquake2 |
+| Source Code | https://github.com/yquake2/yquake2<br>https://github.com/yquake2/xatrix<br>https://github.com/yquake2/rogue |
 | Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
@@ -14,8 +14,10 @@
 | Project Status | [Active](glossary#active) |
 | Build System | Make |
 | Programming Language(s) | C/C++ |
-| Data Situation | Looks for data in `~/.yq2/` (`baseq2`, `music` folders, etc.) |
+| Data Situation | Looks for data in `~/.yq2/` (`baseq2`, `xatrix`, `rogue`, `music` folders, etc.) |
 | Homebrew Requirements | ```brew install sdl2 openal-soft```|
 
 ### Notes
 I have to run `dylibbundler` on the renderer and rules `.dylib` files directly because the `MSPBuildSystem` scripts are designed to run on the main executable but nothing else. Same for the `lipo` routine. 
+
+This game actually has three different repos, the two others being for the mission packs. 
