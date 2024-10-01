@@ -6,6 +6,7 @@
 | Homepage  | https://antonior-software.blogspot.com/2016/05/abuse-1996-sdl-port-09a.html |
 | Source Code | https://github.com/antrad/Abuse_1996 |
 | Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| MSP Fork | https://github.com/MacSourcePorts/Abuse_1996 |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
 | Source Code Strategy | [Source available](glossary#source-available) |
