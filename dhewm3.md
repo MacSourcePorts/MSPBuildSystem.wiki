@@ -5,8 +5,7 @@
 | Game(s) | *DOOM 3* |
 | Homepage  | https://dhewm3.org/ |
 | Source Code | https://github.com/dhewm/dhewm3 |
-| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
-| MSP Fork | https://github.com/MacSourcePorts/dhewm3 |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
 | Source Code Strategy | [Source available](glossary#source-available) |
@@ -23,13 +22,4 @@ Similar deal to yquake2 - mostly straighforward Makefile, manual need to referen
 
 This project actually prefers we do the build as the main dev does not own a Mac
 
-### MSP Fork differences
-```
-.gitignore
-doom3.icns
-macsourceports_universal2.sh
-CMakeLists.txt
-neo/framework/Common.cpp
-```
-
-`neo/framework/Common.cpp` changes appear to be to enable the finding of the `.dylib` files int the bundle itself. I should discuss it with @Doomed_Daniel about doing a PR for it. 
+MSP had a fork but the changes have been merged into the main repo. 
