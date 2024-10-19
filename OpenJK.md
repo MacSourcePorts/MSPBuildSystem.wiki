@@ -5,8 +5,7 @@
 | Game(s) | *Jedi Knight II: Jedi Outcast, Jedi Knight: Jedi Academy* |
 | Homepage  | https://github.com/JACoders/OpenJK |
 | Source Code | https://github.com/MacSourcePorts/OpenJK |
-| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
-| MSP Fork | https://github.com/MacSourcePorts/OpenJK |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
 | Source Code Strategy | [Source available](glossary#source-available) |
@@ -31,16 +30,6 @@ So,
 - `OpenJK-SP.app`: plays *Jedi Knight: Jedi Academy* single player
 - `OpenJK-MP.app`: plays *Jedi Knight: Jedi Academy* multiplayer
 
-### MSP Fork differences
-```
-.gitignore
-CMakeLists.txt
-code/client/cl_cgame.cpp
-code/client/vmachine.cpp
-code/client/vmachine.h
-codeJK2/game/bg_pmove.cpp (formatting change only, nonessential)
-macsourceports_universal2.sh
-shared/qcommon/q_platform.h
-```
+This build used to use a fork but now the native code just handles arm64 natively.
 
-This is another id Tech 3 project that needs the specific changes to be Apple Silicon. I should do a PR with the main project. 
+The CMake script for this one makes filenames based off of the build system's arch which is a problem with cross compiling (i.e., `x86_64` filenames say `arm64`) and the fix that should work breaks something else in the build for some reason so I'm moving/renaming things the hard way. 
