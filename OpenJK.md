@@ -4,7 +4,7 @@
 | Source Port  | OpenJK/OpenJO |
 | Game(s) | *Jedi Knight II: Jedi Outcast, Jedi Knight: Jedi Academy* |
 | Homepage  | https://github.com/JACoders/OpenJK |
-| Source Code | https://github.com/MacSourcePorts/OpenJK |
+| Source Code | https://github.com/JACoders/OpenJK |
 | Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
