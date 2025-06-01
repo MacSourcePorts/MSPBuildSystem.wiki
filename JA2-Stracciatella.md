@@ -22,3 +22,7 @@ The only tricks to this one are
 1. It has two executables, a launcher that lets you specify things such as mods, and
 2. It used `@rpath` in the executables, necessitating manual tweaking with `install_name_tool` before `dylibbundler` could do its thing
 3. Because of the above, the `build_app_bundle.sh` script can't be used
+
+The project has issues building for Intel, but since the official project does its own Intel build, I'm just doing an Apple Silicon build. 
+
+It comes with its own copy of the SDL2 framework which necessitates the rpath tweaks above, even on the build server. 
