@@ -15,10 +15,12 @@
 | Build System | Xcode |
 | Programming Language(s) | C/C++ |
 | Data Situation | `DOOM64.WAD` in `~/Library/Application Support/doom64ex-plus` |
-| Homebrew Requirements | ```brew install sdl2 and sdl2_net zLib libPNG FluidSynth```|
+| Homebrew Requirements | ```brew install sdl3 sdl3_net zLib libPNG FluidSynth```|
 
 ### Notes
 
-This is one of a handful of projects using Xcode, long term I need to either give it CMake support or just figure out the command line experience needed to build it and package it with *xcodebuild* or something but in the meantime I basically put the resulting app bundle from Xcode into the `MSPBuildSystem` subdirectory and run the script on it. 
+This project uses Xcode and I have now figured out the way to automate that. 
 
 Also this project broke for a while and I sussed out the issue was that the new method of figuring out OpenGL support was broken on Mac. 
+
+This is one of the few projects using SDL3. It's also using fluidsynth-lite but there's an issue so on the build server now I am using full fat FluidSynth linked to SDL3. This project comes with its own libraries. 
