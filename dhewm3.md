@@ -20,6 +20,4 @@
 ### Notes
 Similar deal to yquake2 - mostly straighforward Makefile, manual need to reference `openal-soft`, and manual `lipo` on `.dylib` files. 
 
-This project actually prefers we do the build as the main dev does not own a Mac
-
-MSP had a fork but the changes have been merged into the main repo. 
+We are doing the official build for this project.
