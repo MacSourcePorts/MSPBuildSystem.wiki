@@ -48,6 +48,4 @@ For this partocilar source port, error messages about `PNG_ARM_NEON_FILE` or `pn
 
 Also for some reason the `googletest` thing doesn't allow the unit test targets for `x86_64` to build, but that's not required to work to make a functioning Universal 2 build. 
 
-We were doing our own fork for this one but now we're using the original. 
-
-The port does make a Mac build but it's Intel-only and unsigned. They're interested in linking to our builds for Apple Silicon/Universal 2 if we can get the process set up for tagged releases.
+We are now doing the official builds for this project and uploading them to their repo. 
