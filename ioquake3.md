@@ -5,8 +5,7 @@
 | Game(s) | *Quake III: Arena* |
 | Homepage  | https://www.ioquake3.org/ |
 | Source Code | https://github.com/ioquake/ioq3 |
-| MSP Fork | https://github.com/MacSourcePorts/ioq3 |
-| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
 | Source Code Strategy | [Source available](glossary#source-available) |
