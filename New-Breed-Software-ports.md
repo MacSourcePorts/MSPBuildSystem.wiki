@@ -135,4 +135,4 @@
 ### Notes
 This is a flurry of games from New Breed Software's developer that I got a request for. They're all fairly simple, they all just do SDL and come with the data, and the forks I did are just modified mirrors of the .tar.gz files on the site. 
 
-Note that they use SDL1 and so they use the new SDL 1.2 compatibility layer that Homebrew now uses in lieu of continuing to support SDL1. 
+Note that they use SDL1 and so they use the new SDL 1.2 compatibility layer that Homebrew now uses in lieu of continuing to support SDL1. I'm doing the same on the build server.
