@@ -15,9 +15,9 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Looks in `~/Library/Application Support/RBDOOM-3-BFG/` for data |
-| Homebrew Requirements | ```brew install cmake sdl2 openal-soft ffmpeg```|
+| Homebrew Requirements | ```brew install cmake sdl2 openal-soft ffmpeg moltenvk```|
 
 ### Notes
-This one is simple enough
+This project now needs/uses Vulkan, and the Vulkan SDK for the headers and shader compilers. 
 
-I was able to switch to just using the project's repo in the build system by specifying `-DCMAKE_PREFIX_PATH=/usr/local`. It also allows me to just use the arm64 `cmake` instead of the x86_64 one.
+Also the full fat project uses a bunch of data from mods to pimp up the graphics, as of now this has to be done manually because it tends to time out on the build server, and it's like 1.5GB of data so it adds up fast on the build server's puny hard drive. 
