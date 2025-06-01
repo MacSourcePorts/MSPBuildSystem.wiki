@@ -23,3 +23,5 @@ This is probably the easiest port to do. And one of the most popular/requested o
 
 ### MSP Fork differences
 Too many to name, plus this isn't from GitHub and the source rarely changes. This one will probably remain an MSP fork
+
+The author recently did the work to make this an SDL3 project, I may just start linking to that.
