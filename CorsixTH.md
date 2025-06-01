@@ -38,8 +38,6 @@ So this one uses Lua and LuaRocks, which seems to be a Homebrew-like package man
 
 Above I have listed the two sets of commands. You'll need to run the `brew` command twice (once for Intel, once for Apple Silicon) and then you'll need to run all eight `luarocks` commands, for each for each environment (similar to Homebrew, Luarocks has its own separate folders)
 
-Also this is the first and (as of this writing) only app I've done parallel apps for. Similar to [GemRB](GemRB), LuaRocks uses `.so` files for macOS and since I don't have visibility or insight into the part of LuaRocks that maintains that I just decided to leave it be and have two apps instead of one Universal one. If I ever figure out how to overcome that I'll address it but the GemRB experience left me thinking this wasn't worth the effort. 
+I am now the official maintainer of the Mac version of the game and with the next build, will use a single Universal 2 build.
 
-Also there was some weird stuff happening in the main/master branch so I'm building off of the `release/v0.66` branch.
-
-I was doing a fork of this one but now I just have us copying over a couple of files (necessary for cross platform builds) and use the project repo.
+As of now I am making a custom set of libraries because sdl2_mixer, with too many of the wrong dependencies, doesn't play the MIDI music. Long term I will firm up a strategy for handling situations like this but this is one of the few with issues at the moment, 
