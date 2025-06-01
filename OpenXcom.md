@@ -18,4 +18,4 @@
 | Homebrew Requirements | ```brew install sdl sdl_mixer sdl_gfx sdl_image yaml-cpp```|
 
 ### Notes:
-Yes this one needs SDL1 stuff. Yes SDL1 exists on Homebrew for Apple Silicon. Yes, Homebrew will now constantly remind you SDL1 is deprecated. 
+This project uses SDL1 so it uses SDL12compat from Homebrew and the build server
