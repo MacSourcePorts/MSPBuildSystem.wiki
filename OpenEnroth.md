@@ -5,8 +5,7 @@
 | Game(s) | *Might and Magic VII* |
 | Homepage  | https://github.com/OpenEnroth/OpenEnroth |
 | Source Code | https://github.com/OpenEnroth/OpenEnroth |
-| Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
-| MSP Fork | https://github.com/MacSourcePorts/OpenEnroth |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
 | Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
 | Source Code Strategy | [Source available](glossary#source-available) |
@@ -20,6 +19,6 @@
 
 ### Notes
 
-Had to add ability to look in `~/Library/Application Support/OpenEnroth` manually, also the project requires shader scripts which I had to bundle in and also modify the code to look in the app bundle for them. 
+Project requires shader scripts which I had to bundle in and also modify the code to look in the app bundle for them. 
 
 Also requires setting the locations of openal-soft and zlib manually, which the build script does. 
