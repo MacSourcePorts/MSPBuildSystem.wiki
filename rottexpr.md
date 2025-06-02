@@ -19,7 +19,7 @@
 | Homebrew Requirements | ```brew install sdl2 sdl2_mixer```|
 
 ### Notes
-Straightforward, but like `shockolate` I've added some logic to in order to find the game data outside of the bundle. It probably should be modified further to use the new `MSPUtils` code to unify the process of finding the folder. Or use that SDL method like `bstone`
+Straightforward, but I've added some logic to in order to find the game data outside of the bundle. I need to use the SDL method for Get_PrefPath but back when I did this one I didn't know about that one. Also I could do a PR but I think this one's been abandoned, untouched since 2020 or so. 
 
 ### MSP Fork differences:
 ```
