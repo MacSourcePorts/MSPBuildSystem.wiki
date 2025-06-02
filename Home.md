@@ -39,6 +39,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [OpenJazz](OpenJazz) (*Jazz Jackrabbit*)
 * [OpenJK/OpenJO](OpenJK) (*Jedi Knight II: Jedi Outcast* single player, *Jedi Knight: Jedi Academy*)
 * [OpenJKDF2](OpenJKDF2) (*Jedi Knight: Dark Forces II*)
+* [OpenMoHAA](OpenMoHAA) (*Medal of Honor: Allied Assault*)
 * [OpenTyrian](OpenTyrian) (*Tyrian*)
 * [OpenTyrian2000](OpenTyrian2000) (*Tyrian 2000*)
 * [OpenXcom](OpenXcom) (*X-COM: UFO Defense*, *X-COM: Terror from the Deep*)
