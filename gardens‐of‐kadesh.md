@@ -1,12 +1,11 @@
 ### Information
 |  |  |
 | ------------- | ------------- |
-| Source Port  | TenhauserGate |
+| Source Port  | Gardens of Kadesh |
 | Game(s) | *Homeworld* |
-| Homepage  | https://gitlab.com/homeworldsdl/TenhauserGate |
-| Source Code | https://gitlab.com/homeworldsdl/TenhauserGate |
-| Build Type | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
-| MSP Fork | https://gitlab.com/MacSourcePorts/TenhauserGate |
+| Homepage  | https://gitlab.com/gardens-of-kadesh/gardens-of-kadesh |
+| Source Code | https://gitlab.com/gardens-of-kadesh/gardens-of-kadesh |
+| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
 | Source Code Strategy | [Source available](glossary#source-available) |
@@ -19,4 +18,4 @@
 | Homebrew Requirements | Xcode project uses the SDL2.framework and SDL2_Image.framework bundles |
 
 ### Notes
-This one had a small number of changes for the bundling but overall it's similar to DOOM64 EX+ in that it's an Xcode project. 
+This project used to be TenhauserGate and used to require changes, I am now the official maintainer of the Mac build for this project. It uses an Xcode project so I have had to learn to automate that. 
