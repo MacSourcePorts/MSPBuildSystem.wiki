@@ -5,7 +5,7 @@
 | Game(s) | *Homeworld* |
 | Homepage  | https://gitlab.com/gardens-of-kadesh/gardens-of-kadesh |
 | Source Code | https://gitlab.com/gardens-of-kadesh/gardens-of-kadesh |
-| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Build Type: | [Official Mac Source Ports Build](glossary#official-mac-source-ports-build) |
 | Port Type | [Original Source Code](glossary#original-source-code) |
 | Project Build Strategy | [Project doesn’t do Mac builds](glossary#project-doesnt-do-mac-builds) |
 | Source Code Strategy | [Source available](glossary#source-available) |
