@@ -1,10 +1,13 @@
 # Build Type
 
-### Mac Source Ports Fork
-Mac Source Ports does the build based off of our own fork
+### Official Mac Source Ports Build
+Mac Source Ports handles the official build for this project based off the project's repo 
 
 ### Mac Source Ports Build
 Mac Source Ports does the build based off of project’s repo 
+
+### Mac Source Ports Fork
+Mac Source Ports does the build based off of our own fork
 
 ### Third Party Build
 Mac Source Ports links to a third party build
