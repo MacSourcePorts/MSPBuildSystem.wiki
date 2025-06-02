@@ -1,7 +1,7 @@
 # Build Type
 
 ### Official Mac Source Ports Build
-Mac Source Ports handles the official build for this project based off the project's repo 
+Mac Source Ports handles the official build for this project, often posted directly to the project's repo itself
 
 ### Mac Source Ports Build
 Mac Source Ports does the build based off of project’s repo 
