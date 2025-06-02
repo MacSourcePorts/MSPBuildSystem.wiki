@@ -9,6 +9,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 
 ## Port notes
 * [Abuse_1996](Abuse_1996) (*Abuse*)
+* [Akhenaten](Akhenaten) (*Pharaoh*, *Cleopatra: Queen of the Nile*)
 * [ArxLibertatis](ArxLibertatis) (*Arx Fatalis*)
 * [augustus](augustus) (*Caesar III*)
 * [bstone](bstone) (*Blake Stone: Aliens of Gold*, *Blake Stone: Planet Strike*)
