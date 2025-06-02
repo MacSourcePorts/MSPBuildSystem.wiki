@@ -18,6 +18,6 @@
 | Homebrew Requirements | ```brew install sdl2 openal-soft```|
 
 ### Notes
-I have to run `dylibbundler` on the renderer and rules `.dylib` files directly because the `MSPBuildSystem` scripts are designed to run on the main executable but nothing else. Same for the `lipo` routine. 
+I have to run `dylibbundler` on the renderer and rules `.dylib` files directly because the `MSPBuildSystem` scripts are designed to run on the main executable but nothing else. Same for the `lipo` routine. On the build server it's the same thing but it's the copy_dependencies script.
 
 This game actually has four different repos, two others being for the mission packs and a third for Capture the Flag. 
