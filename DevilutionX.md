@@ -5,7 +5,7 @@
 | Game(s) | *Diablo* |
 | Homepage  | https://github.com/diasurgical/devilutionX |
 | Source Code | https://github.com/diasurgical/devilutionX |
-| Build Type: | [Mac Source Ports Build](glossary#mac-source-ports-build) |
+| Build Type: | [Official Mac Source Ports Build](glossary#official-mac-source-ports-build) |
 | Port Type | [Recreated Source Code](glossary#recreated-source-code) |
 | Project Build Strategy | [Project doesn't do Universal 2 App Bundles](glossary#project-doesnt-do-universal-2-app-bundles) |
 | Source Code Strategy | [Source available](glossary#source-available) |
