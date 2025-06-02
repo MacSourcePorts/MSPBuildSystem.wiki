@@ -22,7 +22,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [DXX-Rebirth](DXX-Rebirth) (*Descent*, *Descent II*)
 * [EDuke32](EDuke32) (*Ion Fury*)
 * [fheroes2](fheroes2) (*Heroes of Might and Magic II*)
-* [Gardens of Kadesh](gardens-of-kadesh) (*Homeworld*)
+* [Gardens of Kadesh](gardens%E2%80%90of%E2%80%90kadesh) (*Homeworld*)
 * [GemRB](GemRB) (*Baldur's Gate*, *Baldur's Gate II*, *Icewind Dale*)
 * [Good-Robot](Good-Robot) (*Good Robot*)
 * [ioquake3](ioquake3) (*Quake III: Arena*)
