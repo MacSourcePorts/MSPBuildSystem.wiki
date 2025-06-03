@@ -43,6 +43,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [OpenTyrian](OpenTyrian) (*Tyrian*)
 * [OpenTyrian2000](OpenTyrian2000) (*Tyrian 2000*)
 * [OpenXcom](OpenXcom) (*X-COM: UFO Defense*, *X-COM: Terror from the Deep*)
+* [OpenXRay](OpenXRay) (*S.T.A.L.K.E.R.: Call of Pripyat*)
 * [RBDOOM-3-BFG](RBDoom3BFG) (*DOOM 3: BFG Edition*)
 * [ReflectionHLE](ReflectionHLE) (*Catacomb 3-D*, *Catacomb Abyss*, *Catacomb Armageddon*, *Catacomb Apocalypse*)
 * [Return to the Roots](RttR) (*The Settlers II*)
