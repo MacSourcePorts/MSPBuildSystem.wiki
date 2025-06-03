@@ -16,6 +16,9 @@ Mac Source Ports links to a third party build
 
 # Port Type
 
+### Official Source Code
+Project's code is from the original game's official source (i.e., Selaco)
+
 ### Original Source Code
 Project's code is from an official release of the game/engine's original source code (i.e., GZDoom)
 
