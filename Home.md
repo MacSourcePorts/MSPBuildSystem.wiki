@@ -49,6 +49,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [R.E.L.I.V.E.](RELIVE) (*Oddworld: Abe's Oddysee*, *Oddworld: Abe's Exoddus*)
 * [RigelEngine](RigelEngine) (*Duke Nukem II*)
 * [rottexpr](rottexpr) (*Rise of the Triad*)
+* [Selaco](Selaco) (*Selaco*)
 * [Serious-Engine](Serious-Engine) (*Serious Sam: The First Encounter*, *Serious Sam: The Second Encounter*)
 * [shockolate](shockolate) (*System Shock*)
 * [uHexen2](uHexen2) (*Hexen II*)
