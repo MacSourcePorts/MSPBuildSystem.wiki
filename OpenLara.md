@@ -7,7 +7,7 @@
 | Source Code | https://github.com/XProger/OpenLara |
 | Build Type: | [Mac Source Ports Fork](glossary#mac-source-ports-fork) |
 | MSP Fork | https://github.com/MacSourcePorts/OpenLara |
-| Port Type | Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
+| Port Type | [Reverse Engineered Source Code](glossary#reverse-engineered-source-code) |
 | Project Build Strategy | [Project doesn’t sign/notarize their App Bundles](glossary#project-doesnt-signnotarize-their-app-bundles) |
 | Source Code Strategy | [Source available](glossary#source-available) |
 | Projct Release Strategy | [Versioned releases from inactive project ](glossary#versioned-releases-from-inactive-project) |
