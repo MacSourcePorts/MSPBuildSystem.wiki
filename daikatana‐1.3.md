@@ -15,7 +15,6 @@
 | Build System | Make |
 | Programming Language(s) | C/C++ |
 | Data Situation | Looks for data in `~/Library/Application Support/daikatana` |
-| Homebrew Requirements | ```brew install sdl2 openal-soft jannson```|
 
 ### Notes
 This one does not have publicly available source code. 
