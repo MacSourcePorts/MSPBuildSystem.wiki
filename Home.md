@@ -15,6 +15,7 @@ This is a repo of notes related to the various projects built by Mac Source Port
 * [bstone](bstone) (*Blake Stone: Aliens of Gold*, *Blake Stone: Planet Strike*)
 * [Commander‐Genius](Commander‐Genius) (*Commander Keen* games)
 * [CorsixTH](CorsixTH) (*Theme Hospital*)
+* [daikatana-1.3](daikatana%E2%80%901.3) (*Daikatana*)
 * [dethrace](dethrace) (*Carmageddon*)
 * [DevilutionX](DevilutionX) (*Diablo*)
 * [dhewm3](dhewm3) (*DOOM 3*)
