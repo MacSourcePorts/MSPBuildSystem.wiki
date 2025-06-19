@@ -15,7 +15,7 @@
 | Build System | Xcode |
 | Programming Language(s) | C/C++ |
 | Data Situation | `DOOM64.WAD` in `~/Library/Application Support/doom64ex-plus` |
-| Homebrew Requirements | ```brew install sdl3 sdl3_net zLib libPNG FluidSynth```|
+| Homebrew Requirements | ```brew install sdl3 sdl3_net zLib libPNG```|
 
 ### Notes
 
@@ -23,4 +23,4 @@ This project uses Xcode and I have now figured out the way to automate that.
 
 Also this project broke for a while and I sussed out the issue was that the new method of figuring out OpenGL support was broken on Mac. 
 
-This is one of the few projects using SDL3. It's also using fluidsynth-lite but there's an issue so on the build server now I am using full fat FluidSynth linked to SDL3. This project comes with its own libraries. 
+This is one of the few projects using SDL3. It was using fluidsynth lite but has since moved to fmod which is not on Homebrew, you have to go to their site to download it. 
