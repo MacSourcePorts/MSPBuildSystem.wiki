@@ -19,6 +19,8 @@
 
 ### Notes
 
+**_IMPORTANT:_** Mac Source Ports does the official build for this project as well as the maintenance. The author does not update the Xcode project so when things change (like with 5.0.0.0) manual intervention is needed. While we do not officially build from a fork, the [tomkidd](https://github.com/tomkidd/Doom64EX-Plus) fork is where the maintenance happens, followed by a PR. This avoids any confusion as to why there's a MSP fork that MSP doesn't use. 
+
 This project uses Xcode and I have now figured out the way to automate that. 
 
 Also this project broke for a while and I sussed out the issue was that the new method of figuring out OpenGL support was broken on Mac. 
