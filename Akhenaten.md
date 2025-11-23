@@ -15,7 +15,7 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Asks for the location of the data on first run. |
-| Homebrew Requirements | ```brew install sdl2 sdl2_mixer libpng```|
+| Dependencies | sdl2 sdl2_mixer |
 
 ### Notes:
 Since Pharaoh is based on the Caesar III engine, this is another source port forking Julius (or is it Augustus?) to play the game. 
