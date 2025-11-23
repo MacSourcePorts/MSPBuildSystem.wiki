@@ -15,15 +15,7 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Files go in `~/Library/Application Support/ArxLibertatis` |
-
-### Homebrew Requirements
-
-```
-brew install cmake boost freetype sdl2 libepoxy qt5 cppunit glm openal-soft
-brew install --cask inkscape
-```
-
-Granted it seems to build without `libepoxy` or `cppunit`. I assume `qt5` is really `qt@5`
+| Dependencies | sdl2 freetype libepoxy openal-soft inkscape |
 
 ### Notes
 This one is actually pretty simple - I'm guessing since someone also makes a command line version for Homebrew, the work of finding the data in `Application Support` has already in place. Everything is down to one executable and once I got it in a faux bundle (no info.plist) the scripts took over.
