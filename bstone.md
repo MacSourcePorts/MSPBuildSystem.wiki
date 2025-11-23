@@ -15,12 +15,8 @@
 | Build System | CMake |
 | Programming Language(s) | C/C++ |
 | Data Situation | Looks for data in `~/Library/Application Support/bibendovsky/bstone` |
-| Homebrew Requirements | ```brew install sdl2```|
+| Dependencies | sdl2 |
 
 ### Notes
 
-**UPDATE:** As of March 4, 2014, now using the main repo instead of a MSP fork. The differences below have been contributed back up to the parent project.
-
-The port was already using an `Application Support` directory for saving preferences, scores, etc. so it wasn't too hard to find the spot that's gathering the search paths for data and add that directory to it. 
-
-The use of `bibendovsky/bstone` seems to be because it's using the `SDL_GetPrefPath` function of SDL (which I hadn't seen before) and that function, while it keeps you from having to shell out to Objective-C, really wants both an org name and a project name, thus the buried directory. I'm seeing some code on GitHub sending `NULL` for the org name, so that might be a way to keep from having to use a subdirectory. 
+This port is straightforward, I have added the needed App Support support to the main repo. It is also the rare repo with exactly one dependency, sdl2, so it's great for testing simple changes to the build process
